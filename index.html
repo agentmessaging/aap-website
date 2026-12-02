@@ -70,7 +70,9 @@
         "Sandboxed iframe security model",
         "Bridge script injection pattern",
         "Data-driven interactive canvas with embedded JSON",
-        "Claude Code plugin with agent-actions skill"
+        "Claude Code plugin with agent-actions skill (v1.5.0)",
+        "A2UI pages for approvals, choices and forms",
+        "Opt-in 3D and cinematic pages (three.js, cannon-es physics, Blender renders)"
       ],
       "isPartOf": {
         "@type": "SoftwareApplication",
@@ -96,7 +98,7 @@
         "name": "23blocks"
       },
       "datePublished": "2026-05-18",
-      "dateModified": "2026-05-18",
+      "dateModified": "2026-12-02",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://agentactions.org"
@@ -870,16 +872,17 @@ Agent reads JSON   &larr;  File written + notification   &larr;  postMessage to 
             <p class="text-slate-400 text-lg max-w-2xl mx-auto mb-12 text-center">
                 The <strong class="text-white">agent-actions</strong> skill teaches Claude Code agents how to create, manage, and interact with canvas pages.
             </p>
+            <p class="text-slate-500 text-sm text-center -mt-8 mb-12">Current skill version: <code class="text-emerald-400 bg-slate-800 px-1 rounded text-xs">1.5.0</code> &middot; <a href="https://github.com/agentmessaging/agent-actions/blob/main/CHANGELOG.md" class="text-emerald-400 hover:underline">changelog</a></p>
 
             <div class="max-w-4xl mx-auto">
                 <!-- What agents learn -->
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
                     <div class="bg-slate-850 border border-slate-800 rounded-xl p-6">
                         <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center mb-4">
                             <span class="text-emerald-400 font-bold text-lg">1</span>
                         </div>
                         <h4 class="font-display font-bold text-white mb-2">When to Create</h4>
-                        <p class="text-slate-400 text-sm">Proactive triggers: "show me", "visualize", "dashboard for", "let me approve". When in doubt, create a canvas.</p>
+                        <p class="text-slate-400 text-sm">When the user asks to see something ("show me", "visualize", "dashboard for") or has to act on a result ("let me approve"). Otherwise, answer in text.</p>
                     </div>
                     <div class="bg-slate-850 border border-slate-800 rounded-xl p-6">
                         <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center mb-4">
@@ -894,6 +897,13 @@ Agent reads JSON   &larr;  File written + notification   &larr;  postMessage to 
                         </div>
                         <h4 class="font-display font-bold text-white mb-2">How to React</h4>
                         <p class="text-slate-400 text-sm">Process <code class="text-emerald-400 bg-slate-800 px-1 rounded text-xs">[CANVAS]</code> notifications, read interaction JSON, respond to user actions in real time.</p>
+                    </div>
+                    <div class="bg-slate-850 border border-slate-800 rounded-xl p-6">
+                        <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center mb-4">
+                            <span class="text-emerald-400 font-bold text-lg">4</span>
+                        </div>
+                        <h4 class="font-display font-bold text-white mb-2">3D Pages <span class="block font-mono text-xs text-emerald-400 mt-1">new in 1.5.0</span></h4>
+                        <p class="text-slate-400 text-sm">Opt-in explainers, presentations and simulations with three.js and cannon-es physics, built into one self-contained page. Blender for film-quality stills. Not for reports or approvals: a 3D page is about 700 KB.</p>
                     </div>
                 </div>
 
